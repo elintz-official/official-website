@@ -1,0 +1,48 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#04090A"/>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <ellipse cx="212" cy="150" rx="260" ry="220" fill="url(#glowLeft)" opacity="0.55"/>
+  <ellipse cx="1336" cy="226" rx="260" ry="220" fill="url(#glowRight)" opacity="0.48"/>
+  <ellipse cx="1010" cy="666" rx="520" ry="210" fill="url(#roadGlow)" opacity="0.34"/>
+  <path d="M230 690C435 628 663 594 918 594C1173 594 1371 625 1524 682V900H230V690Z" fill="url(#road)"/>
+  <path d="M648 900L772 594H828L952 900H648Z" fill="url(#lane)" opacity="0.82"/>
+  <path d="M764 900L802 594H798L836 900H764Z" fill="#E8F6B7" opacity="0.88"/>
+  <path d="M488 718C592 676 719 653 870 653C1021 653 1148 676 1252 718" stroke="url(#horizon)" stroke-width="2" opacity="0.72"/>
+  <path d="M0 0H1600V900H0V0Z" fill="url(#vignette)" opacity="0.75"/>
+  <defs>
+    <linearGradient id="bg" x1="800" y1="0" x2="800" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071214"/>
+      <stop offset="0.48" stop-color="#081113"/>
+      <stop offset="1" stop-color="#030607"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(212 150) rotate(90) scale(220 260)">
+      <stop stop-color="#7FD46A"/>
+      <stop offset="1" stop-color="#7FD46A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1336 226) rotate(90) scale(220 260)">
+      <stop stop-color="#FFAA54"/>
+      <stop offset="1" stop-color="#FFAA54" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="roadGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 666) rotate(90) scale(210 520)">
+      <stop stop-color="#98C154"/>
+      <stop offset="1" stop-color="#98C154" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="road" x1="877" y1="594" x2="877" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111A1D"/>
+      <stop offset="1" stop-color="#06090A"/>
+    </linearGradient>
+    <linearGradient id="lane" x1="800" y1="594" x2="800" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7DAA41"/>
+      <stop offset="1" stop-color="#445B1F"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="488" y1="686" x2="1252" y2="686" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7FD46A" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFAA54" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(800 450) rotate(90) scale(450 800)">
+      <stop offset="0.58" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000"/>
+    </radialGradient>
+  </defs>
+</svg>

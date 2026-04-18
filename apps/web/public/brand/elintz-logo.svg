@@ -1,0 +1,28 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="outerRing" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(60 60) rotate(90) scale(54)">
+      <stop stop-color="#FFFDF8"/>
+      <stop offset="0.68" stop-color="#F1ECE3"/>
+      <stop offset="1" stop-color="#D1C9BB"/>
+    </radialGradient>
+    <radialGradient id="innerCore" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(60 60) rotate(90) scale(42)">
+      <stop stop-color="#17273A"/>
+      <stop offset="0.78" stop-color="#07101B"/>
+      <stop offset="1" stop-color="#02050B"/>
+    </radialGradient>
+    <linearGradient id="metalStroke" x1="30" y1="38" x2="80" y2="82" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.28" stop-color="#E3E8EE"/>
+      <stop offset="0.58" stop-color="#909AA6"/>
+      <stop offset="0.8" stop-color="#FBFCFD"/>
+      <stop offset="1" stop-color="#9DA5AF"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="54" fill="url(#outerRing)"/>
+  <circle cx="60" cy="60" r="43.5" fill="url(#innerCore)" stroke="#2D3B4D" stroke-width="2"/>
+  <g fill="url(#metalStroke)">
+    <path d="M30 46.5C30 42.3579 33.3579 39 37.5 39H70V46H38.8C37.2536 46 36 47.2536 36 48.8C36 50.3464 37.2536 51.6 38.8 51.6H64.5V58.4H38C33.5817 58.4 30 54.8183 30 50.4V46.5Z"/>
+    <path d="M30 61.6H70V68.4H30V61.6Z"/>
+    <path d="M30 76.4H70V83H37.5C33.3579 83 30 79.6421 30 75.5V76.4Z"/>
+  </g>
+</svg>
